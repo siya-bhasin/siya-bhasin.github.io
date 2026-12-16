@@ -8,6 +8,7 @@ tags: [test]
 comments: true
 mathjax: true
 author: Siya B
+thumbnail-img: /assets/img/childhoodnostalgia.jpg
 ---
 Bello 😢😢
 The title of my final project was "Childhood Nostalgia"
