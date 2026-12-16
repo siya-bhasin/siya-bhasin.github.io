@@ -18,6 +18,8 @@ My main takeaway from this class was learning how to use technology to make whim
 I feel really happy being able to say that I know how to make all these cool things with these cool functions-- stuff a lot of my friends were surprised that somebody could be capable of making in a 100 level class. It makes me excited to see what all cool things I can continue to make if I stick to computing :) 
 Here is a summary image of my Project Collection/ demo day handout:
 
+![demo day handout](/assets/img/childhoodnostalgia.jpg)
+
 This is the written version of my demonstration pitch:
 
 Bello!
